@@ -10,11 +10,8 @@ Son développement continu est assuré par des étudiants de **l'ENSAM**, sous l
 
 ### L'application Web
 
-L'application Web **Assess** est accessible à l'adresse suivante : [_Assess_](https://assess-online-sandbox.herokuapp.com/)
+L'application Web **Assess** est accessible à l'adresse suivante : [_Assess_](https://assess.ensam.eu/)
 
-### Le container
-
-Le container de Assess est hébergé chez Heroku à l'adresse suivante : [_Heroku Assess_](https://dashboard.heroku.com/apps/assess-online-sandbox)
 
 ***
 
